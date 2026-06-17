@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Force standard system boundaries on root elements */
+html, 
+body, 
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+*, 
+::before, 
+::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Custom Minimalist Scrollbar to match target mockups */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* DARK THEME */
+html.dark body {
+  background: #060b17;
+  color: white;
+}
+
+/* LIGHT THEME */
+html:not(.dark) body {
+  background: #f7f8fc;
+  color: #111827;
+}
